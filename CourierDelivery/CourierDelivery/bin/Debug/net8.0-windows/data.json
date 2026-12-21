@@ -1,0 +1,43 @@
+{
+  "Customers": [
+    {
+      "Id": 1,
+      "FullName": "\u018Fli M\u0259mm\u0259dov",
+      "Phone": "050 111 22 33",
+      "Address": "Bak\u0131, Nizami k\u00FC\u00E7. 10"
+    },
+    {
+      "Id": 2,
+      "FullName": "Leyla H\u0259s\u0259nova",
+      "Phone": "055 444 55 66",
+      "Address": "Bak\u0131, X\u0259tai pr. 25"
+    }
+  ],
+  "Couriers": [
+    {
+      "Id": 1,
+      "FullName": "R\u0259\u015Fad \u018Fliyev",
+      "Phone": "070 777 88 99",
+      "Vehicle": "Motosiklet"
+    },
+    {
+      "Id": 2,
+      "FullName": "Elvin Quliyev",
+      "Phone": "051 222 33 44",
+      "Vehicle": "Velosiped"
+    }
+  ],
+  "Orders": [
+    {
+      "Id": 2,
+      "CustomerId": 2,
+      "CourierId": 1,
+      "Description": "rr",
+      "FromAddress": "jh",
+      "ToAddress": "ee",
+      "Price": 233,
+      "CreatedAt": "2026-12-21T22:32:40.405845+04:00",
+      "Status": 1
+    }
+  ]
+}

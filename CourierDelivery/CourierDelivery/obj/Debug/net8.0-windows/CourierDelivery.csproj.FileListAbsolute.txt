@@ -1,0 +1,16 @@
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\bin\Debug\net8.0-windows\CourierDelivery.exe
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\bin\Debug\net8.0-windows\CourierDelivery.deps.json
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\bin\Debug\net8.0-windows\CourierDelivery.runtimeconfig.json
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\bin\Debug\net8.0-windows\CourierDelivery.runtimeconfig.dev.json
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\bin\Debug\net8.0-windows\CourierDelivery.dll
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\bin\Debug\net8.0-windows\CourierDelivery.pdb
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.dll
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\refint\CourierDelivery.dll
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.pdb
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierDelivery.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\ref\CourierDelivery.dll
+C:\Users\User\OneDrive\Documents\CourierDelivery\CourierDelivery\obj\Debug\net8.0-windows\CourierD.A3E46754.Up2Date
